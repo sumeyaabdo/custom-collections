@@ -18,4 +18,7 @@ public class FixedList<T> {
             System.out.println("List is full.");
         }
     }
+    public List<T> getItems() {
+        return new ArrayList<>(items);
+    }
 }
