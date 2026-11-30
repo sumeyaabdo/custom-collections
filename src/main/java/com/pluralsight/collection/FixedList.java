@@ -11,4 +11,11 @@ public class FixedList<T> {
         this.maxSize = maxSize;
         this.items = new ArrayList<>();
     }
+    public void add(T item) {
+        if (items.size() < maxSize) {
+            items.add(item);
+        } else {
+            System.out.println("List is full.");
+        }
+    }
 }
