@@ -1,5 +1,5 @@
 package com.pluralsight;
-
+import java.time.LocalDate;
 import com.pluralsight.collection.FixedList;
 
 public class Main {
@@ -13,5 +13,14 @@ public class Main {
         numbers.add(43); // This should fail
 
         System.out.println(numbers.getItems().size());
+
+        FixedList<LocalDate> dates = new FixedList<>(2);
+
+        dates.add(LocalDate.now());
+        dates.add(LocalDate.now());
+       // dates.add(15);
+
+        dates.add(LocalDate.now());
+        System.out.println(dates.getItems().size());
     }
 }
